@@ -1,5 +1,6 @@
 (function () {
   var LANGS = ['kk', 'ru', 'en'];
+  var PLACEHOLDER = '\u27E6';
   var nodes = document.querySelectorAll('[data-i18n]');
   var en = { title: document.title };
   var descEl = document.querySelector('meta[name="description"]');
@@ -33,9 +34,13 @@
 
   function setupLinks() {
     document.querySelectorAll('[data-config]').forEach(function (a) {
-      var v = CONFIG[a.getAttribute('data-config')];
-      if (!v || v.indexOf('\u27E6') > -1) return;
-      var isMail = a.getAttribute('data-config') === 'email';
+      var kind = a.getAttribute('data-config');
+      var v = CONFIG[kind];
+      if (!v || v.indexOf(PLACEHOLDER) > -1) {
+        if (kind === 'repo') a.hidden = true;
+        return;
+      }
+      var isMail = kind === 'email';
       a.setAttribute('href', isMail ? 'mailto:' + v : v);
       if (isMail) a.textContent = v; else a.setAttribute('rel', 'noopener');
     });
