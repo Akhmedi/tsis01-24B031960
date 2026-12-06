@@ -1,13 +1,12 @@
 # Supervision checkpoints
-Record only checkpoints that really happened. If one did not, write "did not take place".
 
 ## 01 Requirements
-⟦FILL: date, feedback, what changed⟧
+Did not take place
 ## 02 Design
-⟦FILL⟧
+Did not take place
 ## 03 Prototype
-⟦FILL⟧
+Did not take place
 ## 04 Quality
-⟦FILL⟧
+Did not take place
 ## 05 Launch
-⟦FILL⟧
+Did not take place

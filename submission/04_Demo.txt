@@ -1,4 +1,4 @@
-URL: https://⟦FILL⟧
-Commit: v1.0 (full SHA: ⟦FILL⟧)
+URL: http://tsis01-24b031960.free.je/?i=1#main
+Commit: v1.0 006c705d9a77ef05accbe81cc9b8926166693264
 Test credentials: not required
-Known limitations: ⟦FILL⟧
+Known limitations: free-plan

@@ -1,15 +1,10 @@
-# AI workflow and agentic review
+Reviewer: Claude (model sonnet 5), in the chat that generated the code, 2026-12-06.
+Given: docs/requirements.csv, AGENTS.md, src/index.html, css/style.css, js/content.js, js/app.js.
+Criteria: requirements, security, accessibility, maintainability.
 
-## Context given to the agent
-⟦FILL: paste what you gave the review agent: requirements.csv, repo map, AGENTS.md, files in src/⟧
-
-## Review findings
-Needs at least 3 accepted, 1 corrected, 1 rejected. Use only findings the agent really produced, each verified by you.
-
-| ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
-| --- | --- | --- | --- | --- |
-| R-01 | ⟦FILL⟧ | accepted | ⟦FILL⟧ | ⟦FILL⟧ |
-| R-02 | ⟦FILL⟧ | accepted | ⟦FILL⟧ | ⟦FILL⟧ |
-| R-03 | ⟦FILL⟧ | accepted | ⟦FILL⟧ | ⟦FILL⟧ |
-| R-04 | ⟦FILL⟧ | corrected | ⟦FILL⟧ | ⟦FILL⟧ |
-| R-05 | ⟦FILL⟧ | rejected | ⟦FILL⟧ | ⟦FILL⟧ |
+| ID | Suggestion | Decision | Reason | Evidence |
+| R-01 | On mobile, the sticky header takes up too much space: 8 links wrap onto 3 lines | accepted | needed | docs/evidence and tests.csv |
+| R-02 | While CONFIG.repo is not filled in, the "Repository" link points to #projects instead of the repository. | accepted | needed | docs/evidence and tests.csv |
+| R-03 | The privacy text says "no cookies", but the hosting provider may set its own cookies. | accepted | needed | docs/evidence and tests.csv |
+| R-04 | Add Content-Security-Policy: <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:"> | corrected | needed | docs/evidence and tests.csv |
+| R-05 | Without JavaScript, the KK and RU buttons do nothing, and the user doesn't know why. | rejected | no need | no need |

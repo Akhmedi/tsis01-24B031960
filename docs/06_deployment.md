@@ -1,22 +1,22 @@
 # Deployment and launch
 
 ## Hosting platforms (all must use HTTPS)
-- InfinityFree (free hosting and free subdomain), GitHub (repository), ⟦FILL: vibe platform⟧
+- InfinityFree (free hosting and free subdomain), GitHub (repository)
 
 ## Public URL
-⟦FILL⟧
+http://tsis01-24b031960.free.je/?i=1#main
 
 ## Release tag
-v1.0, commit ⟦FILL: output of git rev-parse v1.0⟧
+v1.0, commit 006c705d9a77ef05accbe81cc9b8926166693264
 
 ## Launch date
-⟦FILL⟧
+2026-12-06
 
 ## Screenshots
-⟦FILL: files in docs/evidence/ for KK, RU, EN on desktop and mobile⟧
+files in docs/evidence 
 
 ## Checks on hosted site
-⟦FILL: results of T-14 to T-19⟧
+tests are in docs/tests.csv
 
 ## Hosting limitations
-⟦FILL: for example free-host downtime or ads injected by the host, if you saw them⟧
+free-hosting

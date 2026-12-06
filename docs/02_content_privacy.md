@@ -1,14 +1,14 @@
 # Content, privacy and ethics
 
 ## Content inventory (kk, ru, en)
-| Item | kk | ru | en | Source / owner |
-| --- | --- | --- | --- | --- |
-| Name, introduction | yes | yes | yes | written by author with AI help, reviewed |
-| Education (KBTU, major, school) | yes | yes | yes | author |
-| Five subjects with descriptions | yes | yes | yes | author's own coursework |
-| Hobbies, achievements, extracurricular, plans | ⟦FILL⟧ | ⟦FILL⟧ | ⟦FILL⟧ | author |
-| Projects (Smart Campus checker, this site) | yes | yes | yes | author |
-| Navigation, labels, metadata | yes | yes | yes | author with AI translation help |
+| Item | kk   | ru   | en   | Source / owner |
+| --- |------|------|------| --- |
+| Name, introduction | yes  | yes  | yes  | written by author with AI help, reviewed |
+| Education (KBTU, major, school) | yes  | yes  | yes  | author |
+| Five subjects with descriptions | yes  | yes  | yes  | author's own coursework |
+| Hobbies, achievements, extracurricular, plans | yes  | yes  | yes  | author |
+| Projects (Smart Campus checker, this site) | yes  | yes  | yes  | author |
+| Navigation, labels, metadata | yes  | yes  | yes  | author with AI translation help |
 | Photos, icons, certificates | none | none | none | not used |
 
 ## Public / private / omitted
