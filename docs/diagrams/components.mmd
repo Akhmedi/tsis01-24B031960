@@ -1,0 +1,10 @@
+classDiagram
+  class IndexHtml{ +sections data-section +English text +data-i18n keys +lang buttons }
+  class StyleCss{ +tokens +responsive layout +focus styles }
+  class ContentJs{ +I18N kk +I18N ru +CONFIG email repo }
+  class AppJs{ +initial() +apply(lang) +setupLinks() }
+  IndexHtml --> StyleCss : styled by
+  IndexHtml --> ContentJs : loads
+  IndexHtml --> AppJs : loads
+  AppJs ..> ContentJs : reads dictionaries
+  AppJs ..> IndexHtml : updates DOM and html lang

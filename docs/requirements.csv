@@ -1,0 +1,33 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language between Kazakh Russian and English on every main page,high,1
+FR-02,FR,,Switching language updates all visible text page title meta description and html lang,high,1
+FR-03,FR,,Home section gives a short introduction,high,1
+FR-04,FR,,Education section shows KBTU major and previous school,high,1
+FR-05,FR,,Subjects section lists coursework with accurate descriptions,high,1
+FR-06,FR,,Activities and projects sections show hobbies achievements extracurriculars and projects,medium,1
+FR-07,FR,,Plans section describes future study or career plans,medium,1
+FR-08,FR,,Contact and privacy sections give a contact method and a privacy statement,high,1
+FR-09,FR,,Site remembers the chosen language and supports a ?lang= deep link,medium,2
+NFR-01,NFR,,Layout works on desktop and on a 375 px wide phone without horizontal scrolling,high,1
+NFR-02,NFR,,Usability: every section is reachable from the top navigation in one click,medium,1
+NFR-03,NFR,,Accessibility: semantic HTML alt text on images visible keyboard focus skip link and sufficient contrast,high,2
+NFR-04,NFR,,Privacy: no phone address grades documents or private photos are published,high,1
+NFR-05,NFR,,Security: HTTPS only no secrets in the repository no third-party scripts,high,2
+NFR-06,NFR,,Performance: no framework or external fonts and total site size under 100 KB,medium,2
+NFR-07,NFR,,Maintainability: translations live in one file and styles and behaviour are separate files,medium,2
+US-01,US,FR-01,As a Russian-speaking visitor I want to read the site in Russian,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all text is Russian and html lang is ru",high,1
+US-02,US,FR-02,As a Kazakh-speaking visitor I want to read the site in Kazakh,high,1
+AC-02,AC,US-02,"Given the home page, When I select KK, Then all text title and description are Kazakh and html lang is kk",high,1
+US-03,US,FR-04,As a reviewer I want to find education subjects activities projects plans contact and privacy,high,1
+AC-03,AC,US-03,"Given the home page, When I open it, Then all eight sections (intro education subjects activities projects plans contact privacy) exist",high,1
+US-04,US,NFR-01,As a visitor on a phone I want the page to fit my screen,high,1
+AC-04,AC,US-04,"Given a 375 px wide screen, When I open any section, Then there is no horizontal scrolling",high,1
+US-05,US,FR-08,As a visitor I want to contact the author without private data being exposed,medium,1
+AC-05,AC,US-05,"Given the contact section, When I read it, Then I see one email link and no phone or address",medium,1
+US-06,US,NFR-03,As a keyboard user I want visible focus and meaningful page metadata,medium,2
+AC-06,AC,US-06,"Given any page, When I tab through it, Then focus is visible and the page has a title lang and alt text on images",medium,2
+US-07,US,FR-09,As a returning visitor I want my language to be remembered,medium,2
+AC-07,AC,US-07,"Given I chose RU, When I reload the page, Then the site opens in RU",medium,2
+US-08,US,NFR-05,As a visitor I want a site that loads over HTTPS without broken links,high,2
+AC-08,AC,US-08,"Given the public URL, When I open it, Then it loads over HTTPS and no link or asset is broken",high,2

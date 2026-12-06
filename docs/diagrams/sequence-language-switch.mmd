@@ -1,0 +1,15 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser
+  participant A as app.js
+  participant C as content.js (I18N)
+  V->>B: open site
+  B->>A: load
+  A->>A: read ?lang or localStorage or navigator.language
+  A->>C: get dictionary
+  A->>B: set html lang, title, meta description, texts
+  V->>B: click RU button
+  B->>A: click event
+  A->>C: get ru dictionary
+  A->>B: update texts, aria-pressed, html lang=ru
+  A->>B: localStorage.setItem lang=ru

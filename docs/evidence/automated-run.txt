@@ -1,0 +1,17 @@
+
+> test
+> node tests/run-tests.mjs
+
+T-01	PASS	three language buttons
+T-02	PASS	RU switch
+T-03	PASS	KK switch
+T-04	PASS	EN switch back
+T-05	PASS	8 data-section blocks
+T-06	PASS	charset, viewport, title
+T-07	PASS	48 keys in kk and ru
+T-08	PASS	title and description translated
+T-09	PASS	0 images, all with alt
+T-10	PASS	no http:// assets
+T-11	PASS	all in-page anchors resolve
+T-12	PASS	language preference stored
+T-13	PASS	?lang=kk deep link
