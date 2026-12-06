@@ -2,12 +2,12 @@
   "student_id": "24B031960",
   "full_name": "Orynbassar Akhmedi",
   "group": "Thu, 14 - 17",
-  "site_url": "http://tsis01-24b031960.free.je/?i=1#main",
-  "repo_url": "https://github.com/Akhmedi/tsis01-24B031960/tree/main",
+  "site_url": "https://tsis01-24b031960.free.je/",
+  "repo_url": "https://github.com/Akhmedi/tsis01-24B031960",
   "release_tag": "v1.0",
-  "vibe_platform": "Claude sonnet5",
+  "vibe_platform": "Claude (claude.ai), model Claude Sonnet 5.5",
   "vibe_project_url": "https://claude.ai/share/932ce9bc-0f12-438c-a7eb-66fa40ab5c18",
   "languages": ["kk", "ru", "en"],
   "has_auth": false,
-  "known_limitations": ["free-plan"]
+  "known_limitations": ["InfinityFree free plan: anti-bot check on first visit and possible downtime", "Without JavaScript only English is shown"]
 }

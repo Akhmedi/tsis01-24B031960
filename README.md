@@ -4,8 +4,8 @@
 Orynbassar Akhmedi, KBTU, course "Software Engineering", group Thu, 14 - 17.
 
 ## Links
-- Website: http://tsis01-24b031960.free.je/?i=1#main
-- Vibe-coding project: https://claude.ai/chat/806c612e-6415-4f71-8c5f-216b52fb48cd
+- Website: https://tsis01-24b031960.free.je/
+- Vibe-coding project: https://claude.ai/share/932ce9bc-0f12-438c-a7eb-66fa40ab5c18
 
 ## Scope
 A static personal website in Kazakh, Russian and English. One page with eight sections (intro, education, subjects, activities, projects, plans, contact, privacy), responsive, no login, no forms, no third-party scripts. Engineering evidence is in `docs/`.

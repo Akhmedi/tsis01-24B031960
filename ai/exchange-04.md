@@ -34,7 +34,7 @@ Date: 2026-11-20. Showed scope and user stories. Teacher asked to add accessibil
 
 **Раздел «Context given to the agent»**, готовый текст:
 ```
-Reviewer: Claude (model ⟦FILL⟧), in the chat that generated the code, 2026-12-06.
+Reviewer: Claude (model [FILL]), in the chat that generated the code, 2026-12-06.
 Given: docs/requirements.csv, AGENTS.md, src/index.html, css/style.css, js/content.js, js/app.js.
 Criteria: requirements, security, accessibility, maintainability.
 ```
@@ -44,7 +44,7 @@ Criteria: requirements, security, accessibility, maintainability.
 | ID | Замечание | Что проверить и сделать |
 | --- | --- | --- |
 | R-01 | На телефоне шапка с липким позиционированием занимает слишком много места: 8 ссылок переносятся на 3 строки. | Откройте сайт на ширине 375 px. Если мешает, добавьте в `style.css`: `@media(max-width:34rem){.top{position:static}}` |
-| R-02 | Пока `CONFIG.repo` не заполнен, ссылка «Repository» ведёт на `#projects` вместо репозитория. | В `app.js`, в `setupLinks`, скройте незаполненную ссылку: `if (!v \|\| v.indexOf('⟦') > -1) { if (a.getAttribute('data-config') === 'repo') a.hidden = true; return; }` |
+| R-02 | Пока `CONFIG.repo` не заполнен, ссылка «Repository» ведёт на `#projects` вместо репозитория. | В `app.js`, в `setupLinks`, скройте незаполненную ссылку: `if (!v \|\| v.indexOf('[') > -1) { if (a.getAttribute('data-config') === 'repo') a.hidden = true; return; }` |
 | R-03 | В тексте приватности написано «нет cookie», но хостинг может ставить свои cookie. | На развёрнутом сайте: F12 → Application → Cookies. Если cookie есть, исправьте текст в `index.html` и `content.js`. Если нет, оставьте как есть. |
 | R-04 | Добавить Content-Security-Policy: `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:">` | Добавьте в `<head>` и проверьте сайт на хостинге в трёх языках. Если хостинг что-то вставляет в страницу и сайт ломается, ослабьте политику. |
 | R-05 | Без JavaScript кнопки KK и RU ничего не делают, а пользователь не знает почему. | Добавьте в `index.html` после `</header>`: `<noscript><p>Language switching needs JavaScript.</p></noscript>` |

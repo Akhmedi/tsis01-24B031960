@@ -1,2 +1,2 @@
-Repository: https://github.com/Akhmedi/tsis01-24B031960/tree/main
-Vibe platform project: https://claude.ai/share/932ce9bc-0f12-438c-a7eb-66fa40ab5c18
+Repository: https://github.com/Akhmedi/tsis01-24B031960
+Vibe platform project (Claude chat, public share link): https://claude.ai/share/932ce9bc-0f12-438c-a7eb-66fa40ab5c18

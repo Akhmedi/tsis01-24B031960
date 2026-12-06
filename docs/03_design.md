@@ -17,7 +17,7 @@ Sticky header with anchor links to each section; wraps into rows on narrow scree
 Three buttons (`data-testid="lang-kk|ru|en"`) call `apply(lang)`, which sets `<html lang>`, title, meta description and every `data-i18n` text. Initial language: `?lang=`, then localStorage, then browser language, then English.
 
 ## Storage
-Only `localStorage` key `lang`. No cookies, no server data.
+Only `localStorage` key `lang`. The site sets no cookies (the free host may set its own technical cookie); no server data.
 
 ## Design decisions and trade-offs
 1. **Plain HTML/CSS/JS instead of React or a CSS framework.** Gain: tiny size, no build step, easy to upload to htdocs, nothing to keep updated. Cost: manual DOM updates and no component reuse.

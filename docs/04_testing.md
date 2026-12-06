@@ -7,12 +7,13 @@
 I and my sister checked this project, all tests passed correctly and went as expected
 
 ## Defects and corrections
-none founf
+No defects were found in the manual tests. Problems found in the agentic review (R-01 to R-04) were fixed, see docs/05_ai_review.md.
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 - HTTPS: InfinityFree subdomain served over HTTPS; checked in T-17 passed.
 - Input validation: not applicable, the site has no forms or user input beyond the `?lang=` value, which is checked against the list kk/ru/en.
+- Content-Security-Policy meta tag (`default-src 'self'`) limits scripts and styles to the site itself.
 - Secrets: none in the code; no API keys; repository history checked 2026-12-06.
 - Authentication: none (has_auth=false).
 - Failure handling: if localStorage is blocked, the site still works (try/catch); unknown language falls back to English.
-- Backup: source in the public GitHub repository plus a local copy http://tsis01-24b031960.free.je/?i=1#plans.
+- Backup: source in the public GitHub repository plus a local copy on my computer.

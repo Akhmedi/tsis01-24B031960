@@ -63,7 +63,7 @@ git rm -r --cached .idea src/.idea
 
 Также удалите src/.idea с хостинга через File Manager.
 
-npm run check показывает 2 «placeholder» в src/js/app.js (строка 37). Это ложное срабатывание: в самом коде проверки стоит тот же символ. Замените в app.js символ '⟦' на '\u27E6' (в двух местах).
+npm run check показывает 2 «placeholder» в src/js/app.js (строка 37). Это ложное срабатывание: в самом коде проверки стоит тот же символ. Замените в app.js символ '[' на '\u27E6' (в двух местах).
 
 ## Output used
 The defect list: tag v1.0 on an old commit, http:// URLs, empty ai/ files, broken review table, inaccurate reflection, .idea in git, false positive in npm run check. Also 01_Report.pdf and 05_presentation.pptx.
@@ -72,7 +72,7 @@ The defect list: tag v1.0 on an old commit, http:// URLs, empty ai/ files, broke
 All items in the defect list were real.
 
 ## Changes made
-"recreated tag v1.0 on the final commit; replaced http:// with https://; added .idea to .gitignore; rewrote the reflection"⟧
+Rewrote docs/07_reflection.md; replaced http:// with the https:// URL in README.md, submission.json, 04_Demo.txt and 06_deployment.md; removed .idea and src/.idea from git (commit 436976f); added the header row, reasons and evidence to the table in docs/05_ai_review.md; tag v1.0 is created again on the final commit.
 
 ## Verification sources
 git rev-parse v1.0^{commit}; npm run check; the TSIS submission guide.

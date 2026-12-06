@@ -1,4 +1,6 @@
-URL: http://tsis01-24b031960.free.je/?i=1#main
-Commit: v1.0 d111df44bff16da68f140eb97440a7f999f32e6b
+URL: https://tsis01-24b031960.free.je/
+Commit: v1.0
 Test credentials: not required
-Known limitations: free-plan
+Known limitations:
+- InfinityFree free plan: on the first visit the host runs its own anti-bot check (adds ?i=1 to the URL) and the site can be temporarily unavailable.
+- Without JavaScript only English is shown and the language buttons do nothing.
