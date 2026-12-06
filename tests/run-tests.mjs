@@ -1,0 +1,42 @@
+// Automated checks (jsdom). Prints one line per test: ID, result.
+import { JSDOM } from 'jsdom'; import fs from 'fs'; import path from 'path';
+const src = path.resolve('src');
+const load = async (url = 'https://example.test/') => {
+  const html = fs.readFileSync(path.join(src, 'index.html'), 'utf8');
+  const dom = new JSDOM(html, { url, runScripts: 'outside-only' });
+  const w = dom.window;
+  for (const f of ['js/content.js', 'js/app.js']) w.eval(fs.readFileSync(path.join(src, f), 'utf8'));
+  return w;
+};
+const res = []; const t = (id, ok, note = '') => { res.push(ok); console.log(`${id}\t${ok ? 'PASS' : 'FAIL'}\t${note}`); };
+const text = (w) => w.document.body.textContent;
+
+let w = await load('https://example.test/?lang=en');
+t('T-01', ['kk','ru','en'].every(l => w.document.querySelector(`[data-testid="lang-${l}"]`)), 'three language buttons');
+w.document.querySelector('[data-testid="lang-ru"]').click();
+t('T-02', w.document.documentElement.lang === 'ru' && /Образование/.test(text(w)), 'RU switch');
+w.document.querySelector('[data-testid="lang-kk"]').click();
+t('T-03', w.document.documentElement.lang === 'kk' && /Білім/.test(text(w)) && /Құпиялылық/.test(text(w)), 'KK switch');
+w.document.querySelector('[data-testid="lang-en"]').click();
+t('T-04', w.document.documentElement.lang === 'en' && /Education/.test(text(w)), 'EN switch back');
+t('T-05', ['intro','education','subjects','activities','projects','plans','contact','privacy'].every(s => w.document.querySelector(`[data-section="${s}"]`)), '8 data-section blocks');
+const d = w.document;
+t('T-06', d.querySelector('meta[charset]')?.getAttribute('charset').toLowerCase() === 'utf-8' && d.querySelector('meta[name=viewport]') && d.title.length > 5, 'charset, viewport, title');
+const keys = [...d.querySelectorAll('[data-i18n]')].map(n => n.getAttribute('data-i18n'));
+const miss = ['kk','ru'].flatMap(l => keys.filter(k => w.I18N[l][k] === undefined).map(k => `${l}:${k}`));
+t('T-07', miss.length === 0, miss.join(',') || `${keys.length} keys in kk and ru`);
+w.document.querySelector('[data-testid="lang-kk"]').click();
+t('T-08', w.document.title === w.I18N.kk.title && d.querySelector('meta[name=description]').content === w.I18N.kk.desc, 'title and description translated');
+const imgs = [...d.querySelectorAll('img')];
+t('T-09', imgs.every(i => i.alt !== null && i.hasAttribute('alt')), `${imgs.length} images, all with alt`);
+const files = ['index.html','css/style.css','js/app.js','js/content.js'].map(f => fs.readFileSync(path.join(src, f), 'utf8')).join('\n');
+t('T-10', !/(src|href)=["']http:\/\//.test(files) && !/url\(["']?http:\/\//.test(files), 'no http:// assets');
+const ids = new Set([...d.querySelectorAll('[id]')].map(e => e.id));
+const broken = [...d.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(h => h && !ids.has(h));
+t('T-11', broken.length === 0, broken.join(',') || 'all in-page anchors resolve');
+w = await load('https://example.test/'); w.document.querySelector('[data-testid="lang-ru"]').click();
+const stored = w.localStorage.getItem('lang');
+t('T-12', stored === 'ru', 'language preference stored');
+w = await load('https://example.test/?lang=kk');
+t('T-13', w.document.documentElement.lang === 'kk', '?lang=kk deep link');
+process.exit(res.every(Boolean) ? 0 : 1);
