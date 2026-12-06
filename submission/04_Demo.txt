@@ -1,4 +1,4 @@
 URL: http://tsis01-24b031960.free.je/?i=1#main
-Commit: v1.0 006c705d9a77ef05accbe81cc9b8926166693264
+Commit: v1.0 d111df44bff16da68f140eb97440a7f999f32e6b
 Test credentials: not required
 Known limitations: free-plan

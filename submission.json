@@ -6,8 +6,8 @@
   "repo_url": "https://github.com/Akhmedi/tsis01-24B031960/tree/main",
   "release_tag": "v1.0",
   "vibe_platform": "Claude sonnet5",
-  "vibe_project_url": "http://tsis01-24b031960.free.je/?i=1#main",
+  "vibe_project_url": "https://claude.ai/share/932ce9bc-0f12-438c-a7eb-66fa40ab5c18",
   "languages": ["kk", "ru", "en"],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": ["free-plan"]
 }

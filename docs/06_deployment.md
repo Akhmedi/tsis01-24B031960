@@ -7,7 +7,7 @@
 http://tsis01-24b031960.free.je/?i=1#main
 
 ## Release tag
-v1.0, commit 006c705d9a77ef05accbe81cc9b8926166693264
+v1.0, commit d111df44bff16da68f140eb97440a7f999f32e6b
 
 ## Launch date
 2026-12-06

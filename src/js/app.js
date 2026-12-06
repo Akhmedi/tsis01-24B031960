@@ -34,7 +34,7 @@
   function setupLinks() {
     document.querySelectorAll('[data-config]').forEach(function (a) {
       var v = CONFIG[a.getAttribute('data-config')];
-      if (!v || v.indexOf('⟦') > -1) return;
+      if (!v || v.indexOf('\u27E6') > -1) return;
       var isMail = a.getAttribute('data-config') === 'email';
       a.setAttribute('href', isMail ? 'mailto:' + v : v);
       if (isMail) a.textContent = v; else a.setAttribute('rel', 'noopener');
