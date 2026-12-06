@@ -1,0 +1,4 @@
+URL: https://⟦FILL⟧
+Commit: v1.0 (full SHA: ⟦FILL⟧)
+Test credentials: not required
+Known limitations: ⟦FILL⟧
